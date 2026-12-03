@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Qatar PTFS - Companhia Virtual</title>
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:#f3f6fb;
+  color:#17243b;
+}
+header{
+  background:#5c153c;
+  color:white;
+  padding:25px 15px;
+  text-align:center;
+}
+header h1{margin:0;font-size:30px}
+header p{margin-bottom:0}
+nav{
+  background:#40102c;
+  padding:13px;
+  text-align:center;
+}
+nav a{
+  color:white;
+  text-decoration:none;
+  margin:0 12px;
+  font-weight:bold;
+}
+.hero{
+  padding:65px 20px;
+  text-align:center;
+  background:linear-gradient(135deg,#651b45,#a33c70);
+  color:white;
+}
+.hero h2{font-size:32px}
+.hero p{font-size:17px}
+.botao{
+  display:inline-block;
+  background:white;
+  color:#651b45;
+  padding:14px 22px;
+  border-radius:8px;
+  text-decoration:none;
+  font-weight:bold;
+  margin-top:15px;
+}
+section{
+  max-width:850px;
+  margin:25px auto;
+  padding:25px;
+  background:white;
+  border-radius:12px;
+}
+h2{color:#651b45}
+input,select,textarea{
+  width:100%;
+  padding:13px;
+  margin:8px 0 16px;
+  border:1px solid #bbb;
+  border-radius:7px;
+  font-size:16px;
+}
+button{
+  background:#651b45;
+  color:white;
+  border:0;
+  padding:14px 20px;
+  border-radius:8px;
+  font-size:16px;
+  font-weight:bold;
+  width:100%;
+}
+footer{
+  text-align:center;
+  padding:25px;
+  background:#40102c;
+  color:white;
+  font-size:13px;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>QATAR PTFS</h1>
+  <p>Uma nova experiência nos céus do PTFS</p>
+</header>
+
+<nav>
+  <a href="#inicio">Início</a>
+  <a href="#empresa">Empresa</a>
+  <a href="#recrutamento">Recrutamento</a>
+</nav>
+
+<div class="hero" id="inicio">
+  <h2>Bem-vindo à Qatar PTFS!</h2>
+  <p>Faça parte da nossa companhia aérea virtual no Roblox.</p>
+  <a class="botao" href="#recrutamento">Quero me inscrever</a>
+</div>
+
+<section id="empresa">
+  <h2>Sobre a Qatar PTFS</h2>
+  <p>
+    Somos uma companhia aérea virtual criada para jogadores
+    do Pilot Training Flight Simulator (PTFS), no Roblox.
+    Nossa missão é oferecer voos e experiências divertidas
+    para nossa comunidade.
+  </p>
+</section>
+
+<section id="recrutamento">
+  <h2>Inscrições abertas</h2>
+  <p>Preencha os dados para demonstrar interesse em entrar na equipe.</p>
+
+  <form id="formulario">
+    <label>Nome do jogador</label>
+    <input id="nome" required placeholder="Seu nome">
+
+    <label>Nickname Roblox</label>
+    <input id="nick" required placeholder="Seu usuário Roblox">
+
+    <label>Cargo desejado</label>
+    <select id="cargo" required>
+      <option value="">Escolha um cargo</option>
+      <option>Piloto</option>
+      <option>Copiloto</option>
+      <option>Comissário</option>
+    </select>
+
+    <label>Experiência no PTFS</label>
+    <textarea id="experiencia" required placeholder="Conte sua experiência"></textarea>
+
+    <label>Por que deseja entrar na Qatar PTFS?</label>
+    <textarea id="motivo" required placeholder="Escreva sua resposta"></textarea>
+
+    <button type="submit">Enviar inscrição</button>
+  </form>
+  <p id="aviso"></p>
+</section>
+
+<footer>
+  Qatar PTFS © 2026<br>
+  Projeto de comunidade virtual. Não afiliado à Qatar Airways ou ao Roblox.
+</footer>
+
+<script>
+document.getElementById("formulario").addEventListener("submit",function(e){
+  e.preventDefault();
+  document.getElementById("aviso").textContent =
+    "Formulário demonstrativo: a inscrição ainda não foi enviada para a administração.";
+});
+</script>
+
+</body>
+  </html>
+  
